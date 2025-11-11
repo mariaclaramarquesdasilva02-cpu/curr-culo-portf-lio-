@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+/* === VARIÁVEIS DE COR === */
+:root {
+  --cor-base: #0a192f;        /* Azul-marinho escuro */
+  --cor-secundaria: #112240;  /* Azul levemente mais claro */
+  --cor-destaque: #00bfa6;    /* Verde-esmeralda vívido */
+  --cor-fundo: #f5f5f5;
+  --cor-texto: #333;
+}
+
+/* === REGRAS GERAIS === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* === HERO / TOPO === */
+.hero {
+  background: linear-gradient(135deg, var(--cor-base), var(--cor-secundaria));
+  color: #fff;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.foto-perfil {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 3px solid var(--cor-destaque);
+  object-fit: cover;
+  margin-bottom: 1rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.hero h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.hero .subtitulo {
+  font-weight: 400;
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
+}
+
+.hero .links .btn-link {
+  color: var(--cor-destaque);
+  font-size: 1.4rem;
+  margin: 0 0.5rem;
+  transition: 0.3s;
+}
+
+.hero .links .btn-link:hover {
+  color: #fff;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background: var(--cor-base);
+  padding: 1rem;
+  text-align: center;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: var(--cor-destaque);
+}
+
+/* === SEÇÕES === */
+.section {
+  padding: 4rem 1.5rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section h2 {
+  color: var(--cor-base);
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  position: relative;
+}
+
+.section h2::after {
+  content: '';
+  width: 60px;
+  height: 3px;
+  background: var(--cor-destaque);
+  display: block;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+.section p {
+  font-size: 1rem;
+}
+
+/* === ITENS DE EXPERIÊNCIA / EDUCAÇÃO === */
+.item {
+  margin-bottom: 2rem;
+}
+
+.item h3 {
+  color: var(--cor-destaque);
+  margin-bottom: 0.3rem;
+  font-size: 1.2rem;
+}
+
+.item .empresa {
+  font-weight: 600;
+  color: var(--cor-base);
+  margin-bottom: 0.5rem;
+}
+
+/* === HABILIDADES === */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+  list-style: none;
+}
+
+.skills li {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  transition: transform 0.2s ease, border 0.3s ease;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.skills li:hover {
+  transform: translateY(-5px);
+  border-color: var(--cor-destaque);
+}
+
+/* === PROJETOS === */
+.grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card h3 {
+  color: var(--cor-base);
+  margin: 1rem;
+  font-size: 1.2rem;
+}
+
+.card p {
+  margin: 0 1rem 1rem;
+  font-size: 0.95rem;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--cor-destaque);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  margin: 0 1rem 1.5rem;
+  transition: background 0.3s;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #009e8c;
+}
+
+.btn.disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+/* === RODAPÉ === */
+footer {
+  background: var(--cor-base);
+  color: #fff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+footer p {
+  margin: 0.3rem 0;
+}
+
+footer a {
+  color: var(--cor-destaque);
+  text-decoration: none;
+  margin: 0 0.5rem;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+/* === RESPONSIVIDADE === */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .skills li {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .section {
+    padding: 3rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .foto-perfil {
+    width: 120px;
+    height: 120px;
+  }
+
+  .hero .subtitulo {
+    font-size: 1rem;
+  }
+
+  .btn {
+    margin: 0.5rem 0;
+  }
+}
